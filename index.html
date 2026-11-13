@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f9f7">
+  <meta name="description" content="Explora experiencias de un día en Cusco, Perú. Descubre Machu Picchu, la Laguna Humantay, la Montaña de Colores y el Valle Sagrado.">
+  <title>Rutas Cusco | Excursiones y experiencias en Perú</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/tours-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-root="">
+  <a class="skip-link" href="#main">Saltar al contenido principal</a>
+<header class="site-header" id="home">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Rutas Cusco - inicio"><svg class="logo-icon" width="29" height="29" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m2.5 24.5 9.1-15 6.5 10.2 4.2-6.1 7.2 10.9H2.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m8.5 14.7 3.1 3 2.8-1.5" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><span>rutas<span class="logo-light">cusco</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-controls="site-nav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="tours.html">Tours</a>
+        <a href="about.html">Nosotros</a>
+        <a href="travel-info.html">Información de viaje</a>
+        <a href="contact.html">Contacto</a>
+        <a href="contact.html" class="nav-cta">Planifica tu viaje <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-frame">
+        <img class="hero-photo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG/1280px-Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG" alt="Terrazas y montañas en Machu Picchu, Perú" fetchpriority="high" data-fallback="assets/images/machu-placeholder.svg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="hero-kicker">Excursiones y experiencias · Cusco, Perú</p>
+          <h1 id="hero-title">Descubre más<br>de Cusco.</h1>
+          <p>Desde antiguos sitios incas hasta rutas de montaña, encuentra una experiencia que valga la pena recordar.</p>
+          <a class="button button-light" href="tours.html">Explora nuestros tours <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-caption">Machu Picchu, Cusco</p>
+      </div>
+    </section>
+
+    <section class="section tours-section" id="tours" aria-labelledby="tours-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">NUESTRAS EXPERIENCIAS</p>
+            <h2 id="tours-title">Un buen día empieza aquí.</h2>
+          </div>
+          <p class="section-intro">Cuatro formas de descubrir los lugares que hacen especial a Cusco.</p>
+        </div>
+        <div class="tour-toolbar">
+          <div class="tour-filters" id="tour-filters" role="group" aria-label="Filtrar tours por categoría">
+            <button class="filter is-active" data-filter="all" type="button" aria-pressed="true">Todos</button>
+            <button class="filter" data-filter="culture" type="button" aria-pressed="false">Cultura</button>
+            <button class="filter" data-filter="nature" type="button" aria-pressed="false">Naturaleza</button>
+            <button class="filter" data-filter="trekking" type="button" aria-pressed="false">Trekking</button>
+          </div>
+          <span class="tour-count" id="tour-count" role="status" aria-live="polite">4 tours</span>
+        </div>
+        <div class="tour-grid" id="tour-grid" aria-label="Ejemplos de tours disponibles"></div>
+        <p class="pricing-note">Los precios mostrados son referenciales en USD para este proyecto de portafolio; no son ofertas reales.</p>
+        <noscript><p>Activa JavaScript para explorar los tours y ver sus detalles.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-photo-wrap">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Ollantaytambo%2C_Temple_Hill_%28Fortress%29.jpg/1280px-Ollantaytambo%2C_Temple_Hill_%28Fortress%29.jpg" alt="Antiguas terrazas de Ollantaytambo en el Valle Sagrado del Perú" loading="lazy" data-fallback="assets/images/sacred-placeholder.svg">
+          <span class="photo-note">Ollantaytambo · Valle Sagrado</span>
+        </div>
+        <div class="about-content">
+          <p class="eyebrow">SOBRE RUTAS CUSCO</p>
+          <h2 id="about-title">Pensado para viajeros curiosos.</h2>
+          <p>Algunos días giran en torno a lugares emblemáticos. Otros tienen más que ver con el camino, las vistas y las historias del recorrido.</p>
+          <p>Rutas Cusco reúne una pequeña selección de experiencias que muestran distintos lados de la región: desde el legado inca hasta los paisajes abiertos de los Andes.</p>
+          <a href="about.html" class="inline-link">Más sobre Rutas Cusco <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <p class="eyebrow">CONTACTO</p>
+          <h2 id="contact-title">Hablemos de tu viaje.</h2>
+          <p>¿Tienes una consulta sobre alguna de nuestras experiencias? Déjanos un mensaje abajo.</p>
+          <p class="contact-location">Con base en Cusco, Perú <span aria-hidden="true">↗</span></p>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="full-name">Tu nombre <span aria-hidden="true">*</span></label>
+              <input id="full-name" name="full-name" type="text" placeholder="Nombre completo" autocomplete="name" minlength="2" maxlength="80" required aria-describedby="name-error">
+              <span id="name-error" class="field-error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="email">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" autocomplete="email" maxlength="120" required aria-describedby="email-error">
+              <span id="email-error" class="field-error" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="field">
+            <label for="tour">Me interesa</label>
+            <select id="tour" name="tour">
+              <option value="">Aún no estoy seguro</option>
+              <option value="machu-picchu">Machu Picchu Full Day</option>
+              <option value="humantay">Laguna Humantay</option>
+              <option value="rainbow-mountain">Montaña de Colores</option>
+              <option value="sacred-valley">Valle Sagrado</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">Tu mensaje <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="4" minlength="10" maxlength="1000" placeholder="Cuéntanos un poco sobre tus planes..." required aria-describedby="message-error"></textarea>
+            <span id="message-error" class="field-error" aria-live="polite"></span>
+          </div>
+          <button class="button button-dark" type="submit">Validar mensaje <span aria-hidden="true">→</span></button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">Esta es una demo front-end. El formulario valida tus datos, pero no envía ni guarda mensajes.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div><a href="index.html" class="footer-brand">rutascusco</a><p>Buenos lugares. Buenas historias.</p></div>
+        <div class="footer-links"><a href="tours.html">Tours</a><a href="about.html">Nosotros</a><a href="travel-info.html">Información de viaje</a><a href="contact.html">Contacto</a></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="year"></span> Rutas Cusco. Todos los derechos reservados.</span>
+        <details class="credit-details"><summary>Créditos de fotos</summary><div class="credit-links">Fotos: <a href="https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_47.JPG" target="_blank" rel="noopener noreferrer">D. Delso (CC BY-SA 4.0)</a>, <a href="https://commons.wikimedia.org/wiki/File:Humantay_Lake.jpg" target="_blank" rel="noopener noreferrer">N. Rénac (CC BY-SA 2.0)</a>, <a href="https://commons.wikimedia.org/wiki/File:Rainbow_Mountain_Peru.jpg" target="_blank" rel="noopener noreferrer">MareikeHeuer (CC0)</a>, <a href="https://commons.wikimedia.org/wiki/File:Ollantaytambo,_Temple_Hill_(Fortress).jpg" target="_blank" rel="noopener noreferrer">S. FUNG (CC BY-SA 4.0)</a>. Recortadas para su visualización.</div></details>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="tour-dialog" class="tour-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+    <div class="dialog-content">
+      <button type="button" class="dialog-close" id="dialog-close" aria-label="Cerrar detalles del tour">×</button>
+      <img id="dialog-image" alt="" class="dialog-image">
+      <div class="dialog-body">
+        <p id="dialog-category" class="eyebrow"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-description"></p>
+        <dl class="dialog-facts">
+          <div><dt>Duración</dt><dd id="dialog-duration"></dd></div>
+          <div><dt>Dificultad</dt><dd id="dialog-difficulty"></dd></div>
+          <div><dt>Desde</dt><dd id="dialog-price"></dd></div>
+        </dl>
+        <p class="dialog-price-note">Precio referencial por persona · USD</p>
+        <div class="dialog-actions"><a href="#" id="dialog-full-link" class="inline-link">Ver tour completo <span aria-hidden="true">→</span></a>
+        <a href="contact.html" id="dialog-contact" class="button button-dark">Consultar este tour <span aria-hidden="true">→</span></a></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
