@@ -1,4 +1,4 @@
-# Rutas Cusco — Multi-page Front-End Website
+# Rutas Cusco - Multi-page Front-End Website
 
 A responsive, multi-page travel agency **portfolio project**, built with semantic HTML5, CSS3 and vanilla JavaScript (ES6+). No framework, build step or backend is needed.
 
